@@ -18,6 +18,13 @@ Baixe o `Idlecast-Setup-<versão>.exe`, abra e escolha a pasta. Depois de instal
 - **Recompra** automática de pokébolas, poções e reviver.
 - Página que cai é recarregada sozinha.
 
+**Painel Automações (na janela do jogo)**
+- **Torre Eterna** automática por conta: uma vez por dia, com Boss Tokens, entra, sobe até o andar escolhido e volta para a hunt.
+- Torre, recompra, Eco, ULTRA e menos animações num painel só, com o que cada conta está fazendo agora.
+- Twitch e Kick de cada conta do jogo, cada uma juntando os próprios pontos.
+- **Liberar memória**: na hora, de tempo em tempo ou acima de um limite de RAM.
+- Visual no estilo da HUD do PokeIdle.
+
 **Lives da Twitch e da Kick para os bônus do jogo**
 - Painel com seus streamers: foto, quem está ao vivo e quantos espectadores.
 - Abre sozinho os canais ao vivo (os streamers oficiais do PokeIdle primeiro).
@@ -38,10 +45,10 @@ O aviso aparece porque o app ainda não tem assinatura digital paga. Clique em *
 Com **e-mail e senha** ou **Discord**, direto no app. Com o **Google**, clique em **Login com Google**: o app abre o Chrome (ou o Edge) numa janela à parte, porque o Google não permite login dentro de apps. Entre lá e, assim que o jogo aparecer logado, a janela fecha sozinha e a conta abre logada no app.
 
 **Preciso estar logado na Twitch e na Kick?**
-Sim, para ganhar pontos de canal. Ao abrir as Lives sem login, o app pede para entrar: o login abre no navegador (com senha, Google, Amazon ou Apple) e a janela fecha sozinha quando você entra.
+Sim, para ganhar pontos de canal. Cada conta do jogo entra na Twitch e na Kick dela pelo painel **Automações**: o login abre no navegador (com senha, Google, Amazon ou Apple) e a janela fecha sozinha quando você entra.
 
 **Como atualizo?**
-Não precisa fazer nada. O app procura versão nova ao abrir, baixa sozinho e pergunta se quer reiniciar para atualizar.
+Não precisa fazer nada. O app procura versão nova sozinho e baixa em segundo plano. Quando ela fica pronta, aparece **Versão … · reiniciar** na barra de cima da janela do jogo; se preferir, ela é instalada quando você fechar o app.
 
 **Funciona no Mac ou no Linux?**
 Por enquanto, só no Windows 10 e 11 (64 bits).

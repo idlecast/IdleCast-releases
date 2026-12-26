@@ -8,12 +8,12 @@ sitemap: true
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Idlecast · O deck para PokeIdle: até 4 contas e pontos das lives da Twitch e da Kick</title>
-<meta name="description" content="Idlecast é um deck gratuito para PokeIdle no Windows: jogue com até 4 contas ao mesmo tempo e junte pontos de canal das lives da Twitch e da Kick, com resgate dos boosts do jogo e atualização automática.">
+<meta name="description" content="Idlecast é um deck gratuito para PokeIdle no Windows: jogue com até 4 contas ao mesmo tempo, deixe a Torre Eterna no automático e junte pontos de canal das lives da Twitch e da Kick, com resgate dos boosts do jogo e atualização automática.">
 <meta name="keywords" content="PokeIdle, Poke Idle, multi conta, várias contas, pokemon idle, pontos de canal, Twitch, Kick, boost, XP, shiny, captura, Idlecast, PokeIdle Deck, Pokeidle Deck">
 <link rel="canonical" href="https://idlecast.github.io/IdleCast-releases/">
 <link rel="icon" type="image/svg+xml" href="img/bola.svg">
 <link rel="icon" type="image/png" href="img/icone.png">
-<meta name="theme-color" content="#0e0c2b">
+<meta name="theme-color" content="#2a1922">
 <meta name="google-site-verification" content="ecJDpDQEEDqVHEiyZMGcOfmITA7UQIhA-dhDmyfsD28">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="pt_BR">
@@ -313,6 +313,97 @@ footer nav{display:flex;gap:22px;flex-wrap:wrap}
 footer a{color:var(--text-2);text-decoration:none}
 footer a:hover{color:var(--text)}
 
+/* ===== Visual da HUD do PokeIdle (madeira, dourado e o xadrez azul), igual ao app ===== */
+:root{
+  --canvas:#2a1922; --panel:#33202b; --panel-2:#462b39;
+  --line:rgba(241,211,183,.13); --line-strong:rgba(241,211,183,.3);
+  --accent:#fccb0f; --accent-hover:#ffe07a;
+  --blue:#e7a86d; --text:#fff6ef; --text-2:#e3c4b4; --text-3:#b8939a;
+  --mad-linha:#480e1e; --mad:#bd6951; --mad-esc:#914850; --mad-quente:#df824c; --mad-luz:#f1d3b7; --mad-luz2:#e7a86d; --mad-base:#722c3f;
+  --vao:#33202b; --vao2:#462b39; --vazio:#1e1219; --ouro-luz:#ffe07a; --ouro:#fccb0f; --ouro-esc:#e8a800; --ouro-tinta:#4a3608;
+  --xadrez:repeating-conic-gradient(#3357e3 0 25%,#587aff 0 50%) 0 0/32px 32px;
+  --hud:Tahoma,Verdana,"Segoe UI",sans-serif;
+  --tshadow:0 1px 2px rgba(30,10,16,.9),0 3px 14px rgba(30,10,16,.6);
+}
+html,body{background:var(--canvas)}
+.ambient::before{background:repeating-conic-gradient(rgba(88,122,255,.07) 0 25%,transparent 0 50%) 0 0/64px 64px}
+.ambient::after{background:radial-gradient(ellipse 60% 50% at 75% 18%,rgba(189,105,81,.28),transparent 70%),radial-gradient(ellipse 50% 40% at 10% 90%,rgba(51,87,227,.16),transparent 70%)}
+.nav.solid{background:linear-gradient(var(--mad-esc),var(--mad) 70%,var(--mad-quente));border-color:var(--mad-linha);box-shadow:0 2px 0 var(--mad-linha),0 10px 30px -12px rgba(0,0,0,.6)}
+.nav.solid ul a{color:var(--text);text-shadow:0 1px 0 var(--mad-linha)}
+.brand{text-shadow:0 2px 0 var(--mad-linha)}
+.btn{border-radius:9px;font-family:var(--hud);font-weight:700;letter-spacing:.03em;text-transform:uppercase}
+.btn-gold{color:var(--ouro-tinta);background:linear-gradient(var(--ouro-luz) 0 30%,var(--ouro) 30% 62%,var(--ouro-esc) 62%);border:0;box-shadow:inset 0 0 0 2px var(--mad-linha),inset 0 -3px 0 rgba(0,0,0,.12),0 4px 0 var(--mad-base),0 14px 30px -10px rgba(252,203,15,.45);text-shadow:0 1px 0 rgba(255,255,255,.5)}
+.btn-gold:hover{background:linear-gradient(#fff0a8 0 30%,var(--ouro-luz) 30% 62%,var(--ouro) 62%);box-shadow:inset 0 0 0 2px var(--mad-linha),inset 0 -3px 0 rgba(0,0,0,.12),0 6px 0 var(--mad-base),0 18px 38px -10px rgba(252,203,15,.55)}
+.btn-ghost{background:var(--vao);border:0;color:var(--text);box-shadow:inset 0 0 0 2px var(--mad-linha),0 4px 0 var(--mad-base)}
+.btn-ghost:hover{background:var(--vao2)}
+.kicker,.label{color:var(--ouro-luz)}
+.band h1 .dot{color:var(--ouro)}
+h2.big,.band h2,.band h1,#baixar h2{text-shadow:0 3px 0 var(--mad-linha),var(--tshadow)}
+/* janela do app na cena: moldura de madeira, botões da HUD, contas no xadrez azul */
+.win{background:var(--mad);border:0;border-radius:14px;box-shadow:inset 0 0 0 2px var(--mad-linha),inset 0 0 0 4px var(--mad-luz),inset 0 0 0 6px var(--mad),inset 0 0 0 8px var(--mad-linha),0 50px 120px -30px rgba(0,0,0,.75),0 0 90px -20px rgba(223,130,76,.35);padding:8px}
+.win-bar{background:linear-gradient(var(--mad-esc),var(--mad) 60%,var(--mad-quente));border-bottom:2px solid var(--mad-linha);color:var(--text);border-radius:8px 8px 0 0;gap:6px}
+.win-bar b{text-shadow:0 1px 0 var(--mad-linha)}
+.win-bar small{color:var(--mad-luz)}
+.pill{background:var(--vao);border:0;border-radius:6px;color:var(--text);font-family:var(--hud);font-weight:700;text-transform:uppercase;font-size:8.5px;letter-spacing:.04em;padding:4px 8px;box-shadow:inset 0 0 0 1.5px var(--mad-linha),0 2px 0 var(--mad-base)}
+.pill.on,.pill.gold{background:linear-gradient(var(--ouro-luz),var(--ouro) 55%,var(--ouro-esc));color:var(--ouro-tinta);box-shadow:inset 0 0 0 1.5px var(--mad-linha),0 2px 0 var(--mad-base)}
+.win-body{background:var(--xadrez);background-size:22px 22px;border-left:2px solid var(--mad-linha);border-right:2px solid var(--mad-linha)}
+.win-status{background:linear-gradient(var(--mad),var(--mad-quente));border-top:2px solid var(--mad-linha);color:var(--text);text-shadow:0 1px 0 var(--mad-linha);border-radius:0 0 8px 8px;font-family:var(--hud);font-weight:700}
+.win-status .on-now{color:#b9f0c6}
+.tile{border:2px solid var(--mad-linha);border-radius:7px}
+.tile-head{background:linear-gradient(var(--mad-esc),var(--mad));border-bottom:2px solid var(--mad-linha);text-shadow:0 1px 0 var(--mad-linha)}
+.tile-head .tchip{margin-left:auto;font-style:normal;font-family:var(--hud);font-size:7.5px;font-weight:700;color:#e9d3ff;background:var(--vao);border-radius:4px;padding:1px 5px;box-shadow:inset 0 0 0 1px var(--mad-linha)}
+.tile-head .tchip+em{margin-left:6px}
+.tile-hud{background:rgba(51,32,43,.85)}
+.live{background:var(--vao);border:0;box-shadow:inset 0 0 0 2px var(--mad-linha),0 30px 70px -20px rgba(0,0,0,.8)}
+.live-row small{color:var(--text-3)}
+.coin{background:radial-gradient(circle at 35% 35%,#fff6c8,var(--ouro) 55%,var(--ouro-esc))}
+/* blocos das seções */
+.eco,.panel-mock{background:var(--mad);border:0;border-radius:14px;box-shadow:inset 0 0 0 2px var(--mad-linha),inset 0 0 0 4px var(--mad-luz),inset 0 0 0 6px var(--mad),inset 0 0 0 8px var(--mad-linha),0 40px 90px -40px rgba(0,0,0,.85);padding:16px}
+.eco-top{color:var(--text);text-shadow:0 1px 0 var(--mad-linha)}
+.eco-top .pill{font-size:10px;padding:5px 11px}
+.eco-top .pill.on{color:var(--ouro-tinta)}
+.eco-top .count{color:var(--mad-luz)}
+.eco-grid{background:var(--xadrez);padding:8px;border-radius:8px;box-shadow:inset 0 0 0 2px var(--mad-linha)}
+.eco-tile{border:2px solid var(--mad-linha);border-radius:8px}
+.eco-acts span{background:var(--vao);border:0;box-shadow:inset 0 0 0 1.5px var(--mad-linha);font-family:var(--hud);font-weight:700;text-transform:uppercase;font-size:10px}
+.eco-acts span.hit{background:linear-gradient(var(--ouro-luz),var(--ouro-esc));color:var(--ouro-tinta);box-shadow:inset 0 0 0 1.5px var(--mad-linha)}
+.feats .n{color:var(--ouro)}
+#lives,#automacoes{background:linear-gradient(180deg,transparent,rgba(51,32,43,.6) 14%,rgba(51,32,43,.6) 86%,transparent)}
+.shot-frame{background:var(--mad);border:0;box-shadow:inset 0 0 0 2px var(--mad-linha),inset 0 0 0 4px var(--mad-luz),inset 0 0 0 6px var(--mad),inset 0 0 0 8px var(--mad-linha),0 60px 140px -50px rgba(0,0,0,.9);padding:12px}
+.note span{background:var(--vao);border:0;box-shadow:inset 0 0 0 2px var(--mad-linha),0 10px 30px -10px rgba(0,0,0,.6)}
+.note i{background:var(--ouro);box-shadow:0 0 0 5px rgba(252,203,15,.25)}
+.boost img{border:0;box-shadow:0 0 0 2px var(--mad-linha),0 40px 100px -40px rgba(0,0,0,.9)}
+.chips span{background:var(--vao);border:0;box-shadow:inset 0 0 0 2px var(--mad-linha)}
+.step .ico{background:var(--vao);border:0;box-shadow:inset 0 0 0 2px var(--mad-linha),0 4px 0 var(--mad-base),0 20px 40px -20px rgba(0,0,0,.8)}
+.step small{color:var(--mad-luz2)}
+.warn{background:rgba(189,105,81,.12);border:2px solid rgba(189,105,81,.4)}
+.warn svg{color:var(--mad-luz2)}
+#baixar .ballmini{filter:drop-shadow(0 20px 50px rgba(252,203,15,.35))}
+.halo{background:radial-gradient(circle,rgba(252,203,15,.12),transparent 60%)}
+/* seção Automações: o painel do jogo */
+.auto-grid{display:grid;grid-template-columns:minmax(0,.95fr) minmax(0,1.05fr);gap:clamp(40px,6vw,90px);align-items:center;margin-top:60px}
+.panel-mock{font-family:"Segoe UI",system-ui,sans-serif;color:var(--text);max-width:460px;justify-self:center;width:100%}
+.pm-head{display:flex;align-items:center;gap:8px;font:700 13px var(--hud);text-transform:uppercase;letter-spacing:.05em;text-shadow:0 1px 0 var(--mad-linha);padding:2px 4px 12px}
+.pm-head img{width:20px;height:20px;image-rendering:pixelated}
+.pm-tabs{display:flex;gap:5px;margin-bottom:10px}
+.pm-tabs span{flex:1;text-align:center;font:700 10px var(--hud);text-transform:uppercase;padding:7px 0;border-radius:6px;background:var(--vao);box-shadow:inset 0 0 0 1.5px var(--mad-linha)}
+.pm-tabs span.on{background:linear-gradient(var(--ouro-luz),var(--ouro) 55%,var(--ouro-esc));color:var(--ouro-tinta)}
+.pm-card{background:var(--vao);border-radius:9px;box-shadow:inset 0 0 0 2px var(--mad-linha);padding:12px 13px;margin-top:9px}
+.pm-title{display:flex;align-items:center;gap:8px;font:700 12px var(--hud);text-transform:uppercase;letter-spacing:.04em;color:var(--ouro-luz);text-shadow:0 1px 0 var(--mad-linha)}
+.pm-title img{width:18px;height:18px;image-rendering:pixelated}
+.pm-title .tg{margin-left:auto}
+.tg{width:34px;height:19px;border-radius:12px;background:#6a4357;box-shadow:inset 0 0 0 2px var(--mad-linha);position:relative;flex:none}
+.tg::after{content:"";position:absolute;left:3px;top:3px;width:13px;height:13px;border-radius:50%;background:#e8cfd8;transition:transform .3s var(--ease)}
+.tg.on{background:linear-gradient(#b9f0c6,#45a860)}
+.tg.on::after{transform:translateX(15px);background:#fff}
+.pm-row{display:flex;justify-content:space-between;align-items:center;gap:10px;font-size:12px;margin-top:9px;color:var(--text-2)}
+.pm-row b{font-weight:600;color:var(--text);background:var(--vazio);padding:4px 9px;border-radius:6px;box-shadow:inset 0 0 0 1.5px var(--mad-linha);font-size:11.5px}
+.pm-now{margin-top:10px;font-size:12px;color:#b9f0c6}
+.pm-now em{font-style:normal;color:var(--ouro-luz);font-family:var(--hud);font-weight:700}
+.pm-log{margin-top:8px;font:11px/1.55 Consolas,ui-monospace,monospace;color:var(--text-3);background:var(--vazio);border-radius:6px;padding:7px 9px;box-shadow:inset 0 0 0 1.5px var(--mad-linha)}
+.pm-btn{display:inline-block;margin-top:10px;font:700 10.5px var(--hud);text-transform:uppercase;letter-spacing:.04em;color:var(--ouro-tinta);background:linear-gradient(var(--ouro-luz),var(--ouro) 55%,var(--ouro-esc));padding:7px 12px;border-radius:7px;box-shadow:inset 0 0 0 1.5px var(--mad-linha),0 3px 0 var(--mad-base)}
+@media (max-width:980px){.auto-grid{grid-template-columns:1fr}}
+
 /* responsivo */
 @media (max-width:1100px){.nav ul{display:none}.nav>ul+.btn{margin-left:auto}}
 @media (max-width:980px){
@@ -352,6 +443,7 @@ footer a:hover{color:var(--text)}
   <a class="brand" href="#topo" aria-label="Idlecast, início"><img src="img/bola.svg" alt="" width="34" height="34">idlecast</a>
   <ul>
     <li><a href="#jogo">Jogo</a></li>
+    <li><a href="#automacoes">Automações</a></li>
     <li><a href="#lives">Lives</a></li>
     <li><a href="#comecar">Como começar</a></li>
     <li><a href="#perguntas">Perguntas</a></li>
@@ -370,7 +462,7 @@ footer a:hover{color:var(--text)}
       <div class="band" data-band="0.24,0.46" data-fx="split">
         <span class="kicker">O jogo</span>
         <h2 data-split>Até 4 contas do PokeIdle lado a lado.</h2>
-        <p class="sub">Cada uma com seu login. Um clique numa conta pode valer para todas.</p>
+        <p class="sub">Cada uma com seu login. A Torre Eterna, a recompra e o Eco trabalham por você.</p>
       </div>
       <div class="band" data-band="0.5,0.74" data-fx="drop">
         <span class="kicker">As lives</span>
@@ -380,7 +472,7 @@ footer a:hover{color:var(--text)}
       <div class="band final" data-band="0.78,1" data-fx="rise">
         <span class="kicker">Grátis para Windows</span>
         <h1 data-split>Idlecast<span class="dot">.</span></h1>
-        <p class="sub">O deck para PokeIdle: até 4 contas e os pontos das lives da Twitch e da Kick no automático.</p>
+        <p class="sub">O deck para PokeIdle: até 4 contas, a Torre Eterna e os pontos das lives da Twitch e da Kick no automático.</p>
         <div class="row">
           <a class="btn btn-gold js-download" href="https://github.com/idlecast/IdleCast-releases/releases/latest"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg><span class="js-download-label">Baixar para Windows</span></a>
           <a class="btn btn-ghost" href="#jogo">Ver o que ele faz</a>
@@ -391,14 +483,14 @@ footer a:hover{color:var(--text)}
 
     <div class="scene" id="scene" aria-hidden="true">
       <div class="win" id="win">
-        <div class="win-bar"><b><img src="img/bola.svg" alt="">idlecast</b><small>POKEIDLE</small><span class="pill">+ Nova conta</span><span class="sp"></span><span class="pill on">Lives</span><span class="pill">Eco</span><span class="pill">ULTRA</span></div>
+        <div class="win-bar"><b><img src="img/bola.svg" alt="">idlecast</b><small>POKEIDLE</small><span class="pill">+ Nova conta</span><span class="sp"></span><span class="pill">Lives</span><span class="pill">Eco</span><span class="pill">ULTRA</span><span class="pill gold">Automações</span></div>
         <div class="win-body" id="tiles">
           <div class="tile"><div class="tile-head"><i></i>Conta 1<em>NV 87</em></div><div class="tile-art"><span class="mon a"></span><span class="mon b"></span></div><div class="tile-hud"><div class="xp"><i></i></div><span><span>Rota 12</span><span>XP +15%</span></span></div></div>
           <div class="tile"><div class="tile-head"><i></i>Conta 2<em>NV 64</em></div><div class="tile-art"><span class="mon a"></span><span class="mon b"></span></div><div class="tile-hud"><div class="xp"><i></i></div><span><span>Caverna</span><span>XP +15%</span></span></div></div>
           <div class="tile"><div class="tile-head"><i></i>Conta 3<em>NV 51</em></div><div class="tile-art"><span class="mon a"></span><span class="mon b"></span></div><div class="tile-hud"><div class="xp"><i></i></div><span><span>Praia</span><span>Captura +10%</span></span></div></div>
-          <div class="tile"><div class="tile-head"><i></i>Conta 4<em>NV 33</em></div><div class="tile-art"><span class="mon a"></span><span class="mon b"></span></div><div class="tile-hud"><div class="xp"><i></i></div><span><span>Torre</span><span>Shiny +5%</span></span></div></div>
+          <div class="tile"><div class="tile-head"><i></i>Conta 4<span class="tchip">Torre 34/50</span><em>NV 33</em></div><div class="tile-art"><span class="mon a"></span><span class="mon b"></span></div><div class="tile-hud"><div class="xp"><i></i></div><span><span>Torre Eterna</span><span>Shiny +5%</span></span></div></div>
         </div>
-        <div class="win-status"><span>4 contas · 4 ligadas</span><span>Lives: 2 players abertos · 4 de 6 canais no ar</span></div>
+        <div class="win-status"><span>4 contas · 4 ligadas · <span class="on-now">● 312 usando agora</span></span><span>Memória 1,9 GB · Lives: 4 de 6 no ar</span></div>
       </div>
       <div class="live tw" id="liveTw"><div class="live-video"><span class="mon a"></span><span class="cam"></span><span class="badge"><i></i>AO VIVO</span><span class="mute">mudo · 160p</span></div><div class="live-row"><span class="av"></span><span><b>Twitch</b><small>streamer oficial</small></span><span class="pts js-pts" data-max="1250">+1.250</span></div></div>
       <div class="live kk" id="liveKk"><div class="live-video"><span class="mon a" style="--mon:#ffb36b"></span><span class="cam"></span><span class="badge"><i></i>AO VIVO</span><span class="mute">mudo · 160p</span></div><div class="live-row"><span class="av"></span><span><b>Kick</b><small>streamer oficial</small></span><span class="pts js-pts" data-max="900">+900</span></div></div>
@@ -478,6 +570,43 @@ footer a:hover{color:var(--text)}
     </div>
   </section>
 
+  <section id="automacoes">
+    <div class="wrap">
+      <span class="label reveal">Painel Automações</span>
+      <h2 class="big reveal">A Torre Eterna sobe sozinha. Todo dia.</h2>
+      <p class="lede reveal">Tudo que roda sozinho fica num painel ao lado das contas, na janela do jogo. Você vê o que cada conta está fazendo e muda na hora, sem menu escondido.</p>
+      <div class="auto-grid">
+        <div class="panel-mock reveal" aria-hidden="true">
+          <div class="pm-head"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M4 6h10M18 6h2M4 12h4M12 12h8M4 18h12M20 18h0"/><circle cx="16" cy="6" r="2"/><circle cx="10" cy="12" r="2"/><circle cx="18" cy="18" r="2"/></svg>Automações</div>
+          <div class="pm-tabs"><span>Conta 1</span><span>Conta 2</span><span>Conta 3</span><span class="on">Conta 4</span></div>
+          <div class="pm-card">
+            <div class="pm-title"><img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABYAAAAWCAYAAADEtGw7AAABKUlEQVR42mNgoBFghDGkRVT+o0s+fXOHEZscLnFkOSZkwbMXzjA0N09gMDV1wXABLnFcepjQFV66eA2r13CJ45JjQRcICfNiWLNqGwMDgwsDw2mG/zBX3bn1BKc4wTCGKbx18wEDAwMDg5q6AgMDAwOcDwPo4pcuXmN48PAew+nTe+BhjDXy0C3AFwQwA9Ejj4WYmCYGwPTjjLynb+4wGhuYMKioycC9TMi16IZiNRgXeLBYgOHBYgGifcBErKEpBdYMKQXWRBvORKssjZGOsSU7bEBPXwvKgqRr9HBmIcZ2hdgPDHveboWyGQY2KJjQg4Fcg9D1MqJLPjlkQZbBMnYnUNIzRhgf3XSMGp7HLCuILSdwlRcYZQU5hqInO+TCCMVgYwMThkEPAN4guFG5GXUEAAAAAElFTkSuQmCC" alt="">Torre Eterna<i class="tg on"></i></div>
+            <div class="pm-row">Subir até <b>Andar 50</b></div>
+            <div class="pm-row">Depois de cada guardião <b>AoE 3×3</b></div>
+            <div class="pm-row">Pokémon em cada andar <b>O melhor pelo ataque</b></div>
+            <div class="pm-now">Agora: <em>andar 34 de 50</em> · 2 Boss Tokens</div>
+            <div class="pm-log">venceu o guardião do andar 30<br>escolheu +dano no andar 33<br>fechou o marco da semana</div>
+          </div>
+          <div class="pm-card">
+            <div class="pm-title">Recompra<i class="tg on"></i></div>
+            <div class="pm-row">Pokébolas, poções e reviver <b>quando acabam</b></div>
+          </div>
+          <div class="pm-card">
+            <div class="pm-title">Todas as contas</div>
+            <div class="pm-row">Liberar de tempo em tempo <b>A cada 4 h</b></div>
+            <span class="pm-btn">Liberar memória</span>
+          </div>
+        </div>
+        <ol class="feats stagger">
+          <li><span class="n">01</span><b>Torre Eterna automática</b><p>Uma vez por dia, com Boss Tokens, a conta vai ao Centro, entra na Torre e sobe até o andar que você escolheu. Escolhe o pokémon de cada andar, poupa os mais fortes e volta para a hunt.</p></li>
+          <li><span class="n">02</span><b>Tudo à vista</b><p>Torre, recompra, Eco, ULTRA e menos animações num painel só, com o que cada conta está fazendo agora.</p></li>
+          <li><span class="n">03</span><b>Uma Twitch e uma Kick por conta</b><p>Cada conta do jogo entra na Twitch e na Kick dela pelo painel e junta os próprios pontos das lives.</p></li>
+          <li><span class="n">04</span><b>Liberar memória</b><p>Limpa o cache e recarrega as contas uma de cada vez. Na hora, de tempo em tempo ou quando a RAM passa do limite.</p></li>
+        </ol>
+      </div>
+    </div>
+  </section>
+
   <section id="lives">
     <div class="wrap">
       <div class="lives-head">
@@ -501,12 +630,12 @@ footer a:hover{color:var(--text)}
         <div><h3><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a9 9 0 1 1-3-6.7M21 4v5h-5"/></svg>Player travado volta</h3><p>Se o vídeo parar, o Idlecast dá play de novo ou recarrega o canal.</p></div>
       </div>
       <div class="boost">
-        <img class="reveal" src="img/resgate.webp" width="782" height="734" alt="Cartão de resgate automático de boosts do Idlecast, com a escolha do bônus para a Twitch e para a Kick" loading="lazy" decoding="async">
+        <img class="reveal" src="img/resgate.webp" width="782" height="734" alt="Cartão de resgate automático de boosts do Idlecast, com o boost e o pacote da Twitch e da Kick de cada conta do jogo" loading="lazy" decoding="async">
         <div>
           <span class="label reveal">Resgate de boosts</span>
           <h2 class="big reveal">O baú some sozinho. O boost chega sozinho.</h2>
-          <p class="lede reveal">O Idlecast pega o baú de bônus da Twitch e resgata o boost do PokeIdle que você escolher assim que o saldo dá. Prefere no manual? Um botão resolve.</p>
-          <div class="chips stagger"><span style="--c:#7d93ff">XP</span><span style="--c:#7ee08a">Captura</span><span style="--c:#f6c33b">Shiny</span><span style="--c:#c48bff">Registro dos resgates</span></div>
+          <p class="lede reveal">O Idlecast pega o baú de bônus da Twitch e resgata o boost do PokeIdle que você escolher, em cada conta do jogo, assim que o saldo dá. Prefere no manual? Um botão resolve.</p>
+          <div class="chips stagger"><span style="--c:#7d93ff">XP</span><span style="--c:#7ee08a">Captura</span><span style="--c:#f6c33b">Shiny</span><span style="--c:#c48bff">Pacote de cada conta</span><span style="--c:#df824c">Registro dos resgates</span></div>
         </div>
       </div>
     </div>
@@ -529,7 +658,7 @@ footer a:hover{color:var(--text)}
         <svg class="steps-line" viewBox="0 0 1000 2" preserveAspectRatio="none" aria-hidden="true"><path d="M0 1H1000"/><path class="run" d="M0 1H1000"/></svg>
         <div class="step"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg></div><small>PASSO 1</small><h3>Baixe o instalador</h3><p>Um arquivo só, o <b>Idlecast-Setup.exe</b>, direto do GitHub.</p></div>
         <div class="step"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg></div><small>PASSO 2</small><h3>Escolha a pasta</h3><p>O instalador é em português e cria os atalhos na área de trabalho e no menu Iniciar.</p></div>
-        <div class="step"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h4a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2h-4M10 17l5-5-5-5M15 12H3"/></svg></div><small>PASSO 3</small><h3>Entre nas contas</h3><p>No jogo, com e-mail e senha ou Discord. Na Twitch e na Kick, pelas páginas oficiais, dentro do app.</p></div>
+        <div class="step"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h4a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2h-4M10 17l5-5-5-5M15 12H3"/></svg></div><small>PASSO 3</small><h3>Entre nas contas</h3><p>No jogo, com e-mail e senha, Discord ou Google. A Twitch e a Kick de cada conta, pelo painel <b>Automações</b>.</p></div>
       </div>
       <div class="warn reveal"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="M12 8v5M12 16h.01"/></svg><p>O Windows pode avisar que o app não é reconhecido, porque ele ainda não tem assinatura digital paga. Clique em <b>Mais informações</b> e depois em <b>Executar assim mesmo</b>.</p></div>
     </div>
@@ -545,8 +674,10 @@ footer a:hover{color:var(--text)}
         <details open><summary>É de graça?<i aria-hidden="true"></i></summary><p>Sim. Sem plano pago e sem anúncio.</p></details>
         <details><summary>O app guarda minhas senhas?<i aria-hidden="true"></i></summary><p>Não. O login é feito nas páginas oficiais do PokeIdle, da Twitch e da Kick, dentro do app ou, no Google, Amazon e Apple, numa janela do navegador com um perfil temporário que é apagado no fim. As sessões ficam só no seu computador e o Idlecast nunca grava nem mostra os tokens delas.</p></details>
         <details><summary>Consigo entrar no jogo com o Google?<i aria-hidden="true"></i></summary><p>Sim. Clique em <b>Login com Google</b> no jogo: o app abre o seu navegador (Chrome, Edge, Brave, Vivaldi ou Opera) numa janela à parte, porque o Google não deixa fazer login dentro de apps. Entre com o Google lá e, assim que o jogo aparecer logado, a janela fecha sozinha e a conta abre logada no app. E-mail e senha e Discord entram direto no app.</p></details>
-        <details><summary>Preciso estar logado na Twitch e na Kick?<i aria-hidden="true"></i></summary><p>Para ganhar pontos de canal, sim. Ao abrir as Lives sem login, o app pede para entrar: o login abre no navegador (com senha, Google, Amazon ou Apple) e a janela fecha sozinha quando você entra. Sem login as lives continuam no painel, mas as vagas automáticas ficam paradas.</p></details>
-        <details><summary>Como atualizo?<i aria-hidden="true"></i></summary><p>Não precisa fazer nada. O app procura versão nova ao abrir, baixa em segundo plano e pergunta se você quer reiniciar para atualizar.</p></details>
+        <details><summary>Preciso estar logado na Twitch e na Kick?<i aria-hidden="true"></i></summary><p>Para ganhar pontos de canal, sim. Cada conta do jogo entra na Twitch e na Kick dela pelo painel <b>Automações</b> (cartão Conta): o login abre no navegador (com senha, Google, Amazon ou Apple) e a janela fecha sozinha quando você entra. Sem login as lives continuam no painel, mas as vagas automáticas ficam paradas.</p></details>
+        <details><summary>Como atualizo?<i aria-hidden="true"></i></summary><p>Não precisa fazer nada. O app procura versão nova sozinho e baixa em segundo plano. Quando ela fica pronta, aparece <b>Versão … · reiniciar</b> na barra de cima da janela do jogo: clique quando quiser, ou ela é instalada quando você fechar o app. Ele nunca reinicia sozinho no meio do jogo.</p></details>
+        <details><summary>A Torre Eterna é automática mesmo?<i aria-hidden="true"></i></summary><p>Sim, e vem desligada. Ligue por conta no painel <b>Automações</b>, escolha até que andar subir e o que fazer depois de cada guardião. Uma vez por dia, com Boss Tokens, a conta entra sozinha, sobe e volta para a hunt. Depois de feita, ela só confere de novo na virada do dia.</p></details>
+        <details><summary>O app fica pesado com 4 contas?<i aria-hidden="true"></i></summary><p>Dá para deixar leve: <b>ULTRA</b> e <b>menos animações</b> aliviam o jogo, e <b>Liberar memória</b> limpa o cache e recarrega as contas uma de cada vez (na hora, de tempo em tempo ou acima de um limite de RAM). A barra de baixo mostra quanta memória o app está usando.</p></details>
         <details><summary>Funciona no Mac ou no Linux?<i aria-hidden="true"></i></summary><p>Por enquanto, só no Windows 10 e 11, de 64 bits.</p></details>
       </div>
     </div>
