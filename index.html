@@ -8,7 +8,7 @@ sitemap: true
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Idlecast: deck para PokeIdle</title>
-<meta name="description" content="Idlecast é um deck gratuito para PokeIdle no Windows: jogue com até 4 contas ao mesmo tempo, deixe a Torre Eterna no automático e junte pontos de canal das lives da Twitch e da Kick, com resgate dos boosts do jogo e atualização automática.">
+<meta name="description" content="Idlecast é um deck gratuito para PokeIdle no Windows: jogue com até 4 contas ao mesmo tempo e junte pontos de canal das lives da Twitch e da Kick no automático, com resgate dos boosts do jogo e atualização automática.">
 <meta name="keywords" content="PokeIdle, Poke Idle, multi conta, várias contas, pokemon idle, pontos de canal, Twitch, Kick, boost, XP, shiny, captura, Idlecast, PokeIdle Deck, Pokeidle Deck">
 <link rel="canonical" href="https://idlecast.github.io/IdleCast-releases/">
 <link rel="icon" type="image/svg+xml" href="img/bola.svg">
@@ -19,13 +19,13 @@ sitemap: true
 <meta property="og:locale" content="pt_BR">
 <meta property="og:site_name" content="Idlecast">
 <meta property="og:title" content="Idlecast: deck para PokeIdle">
-<meta property="og:description" content="Jogue PokeIdle com até 4 contas ao mesmo tempo, deixe a Torre Eterna no automático e junte pontos de canal das lives da Twitch e da Kick. Grátis, para Windows.">
+<meta property="og:description" content="Jogue PokeIdle com até 4 contas ao mesmo tempo e junte pontos de canal das lives da Twitch e da Kick no automático. Grátis, para Windows.">
 <meta property="og:url" content="https://idlecast.github.io/IdleCast-releases/">
-<meta property="og:image" content="https://idlecast.github.io/IdleCast-releases/img/idlecast.png?v=2">
+<meta property="og:image" content="https://idlecast.github.io/IdleCast-releases/img/idlecast.png?v=3">
 <meta property="og:image:width" content="1280">
 <meta property="og:image:height" content="640">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:image" content="https://idlecast.github.io/IdleCast-releases/img/idlecast.png?v=2">
+<meta name="twitter:image" content="https://idlecast.github.io/IdleCast-releases/img/idlecast.png?v=3">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -33,13 +33,13 @@ sitemap: true
   "name": "Idlecast",
   "operatingSystem": "Windows 10, Windows 11",
   "applicationCategory": "GameApplication",
-  "description": "Deck para PokeIdle: jogue PokeIdle com até 4 contas ao mesmo tempo, deixe a Torre Eterna no automático e junte pontos de canal das lives da Twitch e da Kick.",
-  "featureList": ["Até 4 contas do PokeIdle ao mesmo tempo", "Torre Eterna automática", "Eco: um clique vale para todas as contas", "Recompra automática", "Pontos de canal da Twitch e da Kick", "Resgate automático dos boosts do PokeIdle", "Atualização automática"],
+  "description": "Deck para PokeIdle: jogue PokeIdle com até 4 contas ao mesmo tempo e junte pontos de canal das lives da Twitch e da Kick no automático.",
+  "featureList": ["Até 4 contas do PokeIdle ao mesmo tempo", "Grade, colunas ou uma conta ampliada", "Modo economia automático", "Aviso de voto no IdleHub", "Pontos de canal da Twitch e da Kick", "Resgate automático dos boosts do PokeIdle", "Atualização automática"],
   "screenshot": "https://idlecast.github.io/IdleCast-releases/img/painel-1440.webp",
   "isAccessibleForFree": true,
   "url": "https://idlecast.github.io/IdleCast-releases/",
   "downloadUrl": "https://github.com/idlecast/IdleCast-releases/releases/latest",
-  "image": "https://idlecast.github.io/IdleCast-releases/img/idlecast.png?v=2",
+  "image": "https://idlecast.github.io/IdleCast-releases/img/idlecast.png?v=3",
   "inLanguage": "pt-BR",
   "offers": { "@type": "Offer", "price": "0", "priceCurrency": "BRL" }
 }
@@ -131,10 +131,10 @@ body.paused *,body.paused *::before,body.paused *::after{animation-play-state:pa
 .win-body{flex:1;display:grid;grid-template-columns:1fr 1fr;grid-template-rows:1fr 1fr;gap:6px;padding:6px;min-height:0}
 .win-status{display:flex;justify-content:space-between;gap:10px;padding:5px 12px;border-top:1px solid rgba(255,255,255,.06);font-size:9.5px;color:#8b8a84;white-space:nowrap;overflow:hidden}
 .tile{position:relative;border-radius:9px;overflow:hidden;border:1px solid rgba(255,255,255,.07);background:linear-gradient(180deg,var(--sky1),var(--sky2) 58%,var(--ground) 58%);display:flex;flex-direction:column;min-height:0}
-.tile:nth-child(1),.eco-tile:nth-child(1){--sky1:#2a2f86;--sky2:#5e6be0;--ground:#3e9a5a}
-.tile:nth-child(2),.eco-tile:nth-child(2){--sky1:#3b1f6e;--sky2:#c06a9c;--ground:#7f5b3a}
-.tile:nth-child(3),.eco-tile:nth-child(3){--sky1:#10325e;--sky2:#3c8fd0;--ground:#c9b37a}
-.tile:nth-child(4),.eco-tile:nth-child(4){--sky1:#1b1440;--sky2:#5a3f9e;--ground:#2f6f6f}
+.tile:nth-child(1),.demo-tile:nth-child(1){--sky1:#2a2f86;--sky2:#5e6be0;--ground:#3e9a5a}
+.tile:nth-child(2),.demo-tile:nth-child(2){--sky1:#3b1f6e;--sky2:#c06a9c;--ground:#7f5b3a}
+.tile:nth-child(3),.demo-tile:nth-child(3){--sky1:#10325e;--sky2:#3c8fd0;--ground:#c9b37a}
+.tile:nth-child(4),.demo-tile:nth-child(4){--sky1:#1b1440;--sky2:#5a3f9e;--ground:#2f6f6f}
 .tile-head{display:flex;align-items:center;gap:6px;padding:5px 8px;background:rgba(10,9,20,.55);font-size:10px;font-weight:600;color:#eee;position:relative;z-index:1}
 .tile-head i{width:6px;height:6px;border-radius:50%;background:#7ee08a;box-shadow:0 0 8px #7ee08a}
 .tile-head em{margin-left:auto;font-style:normal;font-family:var(--pixel);font-size:8px;color:#ffe9a8}
@@ -142,9 +142,9 @@ body.paused *,body.paused *::before,body.paused *::after{animation-play-state:pa
 .tile-art::before{content:"";position:absolute;left:0;right:0;bottom:0;height:30%;background:repeating-conic-gradient(rgba(0,0,0,.12) 0 25%,transparent 0 50%) 0 0/14px 14px}
 .mon{position:absolute;bottom:22%;width:22%;aspect-ratio:1;border-radius:50%;background:radial-gradient(circle at 35% 30%,rgba(255,255,255,.55) 0 12%,transparent 13%),var(--mon,#f6c33b);box-shadow:inset -4px -5px 0 rgba(0,0,0,.18);animation:bob 2.6s var(--ease-in-out) infinite alternate}
 .mon.a{left:14%;--mon:#ffcf5a}.mon.b{right:16%;--mon:#ff7a8a;animation-delay:-1.3s;width:17%}
-.tile:nth-child(2) .mon.a,.eco-tile:nth-child(2) .mon.a{--mon:#8fe3ff}
-.tile:nth-child(3) .mon.a,.eco-tile:nth-child(3) .mon.a{--mon:#b78cff}
-.tile:nth-child(4) .mon.a,.eco-tile:nth-child(4) .mon.a{--mon:#7cf0b0}
+.tile:nth-child(2) .mon.a,.demo-tile:nth-child(2) .mon.a{--mon:#8fe3ff}
+.tile:nth-child(3) .mon.a,.demo-tile:nth-child(3) .mon.a{--mon:#b78cff}
+.tile:nth-child(4) .mon.a,.demo-tile:nth-child(4) .mon.a{--mon:#7cf0b0}
 .mon::before,.mon::after{content:"";position:absolute;top:38%;width:11%;height:17%;border-radius:50%;background:#1a1440}
 .mon::before{left:30%}.mon::after{left:56%}
 @keyframes bob{to{transform:translateY(-14%)}}
@@ -208,24 +208,21 @@ h2.big{font-family:var(--display);font-weight:800;font-size:clamp(36px,4.6vw,66p
 .stagger.in>*:nth-child(2){transition-delay:.09s}.stagger.in>*:nth-child(3){transition-delay:.18s}.stagger.in>*:nth-child(4){transition-delay:.27s}.stagger.in>*:nth-child(5){transition-delay:.36s}.stagger.in>*:nth-child(6){transition-delay:.45s}
 .stagger.in.done>*:nth-child(n){transition-delay:0s}
 
-/* jogo: demo do Eco */
+/* jogo: demo dos layouts */
 .game-grid{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(40px,6vw,90px);align-items:center;margin-top:60px}
-.eco{position:relative;border-radius:20px;padding:12px;background:linear-gradient(180deg,var(--panel-2),var(--panel));border:1px solid var(--line);box-shadow:0 40px 90px -40px rgba(0,0,0,.8)}
-.eco-top{display:flex;align-items:center;gap:8px;padding:4px 6px 12px;font-size:13px;color:var(--text-2)}
-.eco-top .pill{font-size:12px;padding:4px 11px}
-.eco-top .pill.on{border-color:rgba(246,195,59,.5);color:var(--accent)}
-.eco-top .count{margin-left:auto;font-family:var(--pixel);font-size:11px;color:var(--text-3)}
-.eco-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
-.eco-tile{position:relative;aspect-ratio:16/10.5;border-radius:12px;overflow:hidden;border:1px solid rgba(255,255,255,.07);background:linear-gradient(180deg,var(--sky1),var(--sky2) 60%,var(--ground) 60%);cursor:pointer;touch-action:manipulation;user-select:none;-webkit-user-select:none}
-.eco-tile .tile-head{font-size:12px;padding:7px 10px}
-.eco-tile .mon{bottom:36%}
-.eco-acts{position:absolute;left:8px;right:8px;bottom:8px;display:grid;grid-template-columns:repeat(3,1fr);gap:6px}
-.eco-acts span{background:rgba(10,9,20,.72);border:1px solid rgba(255,255,255,.14);border-radius:7px;text-align:center;font-size:11px;font-weight:600;padding:6px 0;color:#e8e6ff;transition:background .35s var(--ease),color .35s var(--ease),border-color .35s var(--ease)}
-.eco-acts span.hit{background:var(--accent);color:#211700;border-color:var(--accent)}
+.demo{position:relative;border-radius:20px;padding:12px;background:linear-gradient(180deg,var(--panel-2),var(--panel));border:1px solid var(--line);box-shadow:0 40px 90px -40px rgba(0,0,0,.8)}
+.demo-top{display:flex;align-items:center;gap:8px;padding:4px 6px 12px;font-size:13px;color:var(--text-2)}
+.demo-top .pill{font-size:12px;padding:4px 11px}
+.demo-top .pill.on{border-color:rgba(246,195,59,.5);color:var(--accent)}
+.demo-top .count{margin-left:auto;font-family:var(--pixel);font-size:11px;color:var(--text-3)}
+.demo-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.demo-tile{position:relative;aspect-ratio:16/10.5;border-radius:12px;overflow:hidden;border:1px solid rgba(255,255,255,.07);background:linear-gradient(180deg,var(--sky1),var(--sky2) 60%,var(--ground) 60%);cursor:pointer;touch-action:manipulation;user-select:none;-webkit-user-select:none}
+.demo-tile .tile-head{font-size:12px;padding:7px 10px}
+.demo-tile .mon{bottom:36%}
 .ripple{position:absolute;width:56px;height:56px;margin:-28px 0 0 -28px;border-radius:50%;border:2px solid var(--accent);pointer-events:none;animation:ripple .7s var(--ease) forwards;z-index:2}
 @keyframes ripple{from{transform:scale(.2);opacity:1}to{transform:scale(1.4);opacity:0}}
 .hand{position:absolute;left:0;top:0;width:30px;height:30px;pointer-events:none;opacity:0;transition:opacity .4s var(--ease),transform .9s var(--ease);z-index:3;filter:drop-shadow(0 4px 8px rgba(0,0,0,.5))}
-.eco-hint{margin-top:14px;text-align:center;font-size:14px;color:var(--text-3)}
+.demo-hint{margin-top:14px;text-align:center;font-size:14px;color:var(--text-3)}
 .feats{list-style:none;padding:0;display:grid}
 .feats li{display:grid;grid-template-columns:52px 1fr;gap:4px 16px;padding:22px 0;border-top:1px solid var(--line)}
 .feats li:last-child{border-bottom:1px solid var(--line)}
@@ -354,24 +351,20 @@ h2.big,.band h2,.band h1,#baixar h2{text-shadow:0 3px 0 var(--mad-linha),var(--t
 .win-status .on-now{color:#b9f0c6}
 .tile{border:2px solid var(--mad-linha);border-radius:7px}
 .tile-head{background:linear-gradient(var(--mad-esc),var(--mad));border-bottom:2px solid var(--mad-linha);text-shadow:0 1px 0 var(--mad-linha)}
-.tile-head .tchip{margin-left:auto;font-style:normal;font-family:var(--hud);font-size:7.5px;font-weight:700;color:#e9d3ff;background:var(--vao);border-radius:4px;padding:1px 5px;box-shadow:inset 0 0 0 1px var(--mad-linha)}
-.tile-head .tchip+em{margin-left:6px}
 .tile-hud{background:rgba(51,32,43,.85)}
 .live{background:var(--vao);border:0;box-shadow:inset 0 0 0 2px var(--mad-linha),0 30px 70px -20px rgba(0,0,0,.8)}
 .live-row small{color:var(--text-3)}
 .coin{background:radial-gradient(circle at 35% 35%,#fff6c8,var(--ouro) 55%,var(--ouro-esc))}
 /* blocos das seções */
-.eco,.panel-mock{background:var(--mad);border:0;border-radius:14px;box-shadow:inset 0 0 0 2px var(--mad-linha),inset 0 0 0 4px var(--mad-luz),inset 0 0 0 6px var(--mad),inset 0 0 0 8px var(--mad-linha),0 40px 90px -40px rgba(0,0,0,.85);padding:16px}
-.eco-top{color:var(--text);text-shadow:0 1px 0 var(--mad-linha)}
-.eco-top .pill{font-size:10px;padding:5px 11px}
-.eco-top .pill.on{color:var(--ouro-tinta)}
-.eco-top .count{color:var(--mad-luz)}
-.eco-grid{background:var(--xadrez);padding:8px;border-radius:8px;box-shadow:inset 0 0 0 2px var(--mad-linha)}
-.eco-tile{border:2px solid var(--mad-linha);border-radius:8px}
-.eco-acts span{background:var(--vao);border:0;box-shadow:inset 0 0 0 1.5px var(--mad-linha);font-family:var(--hud);font-weight:700;text-transform:uppercase;font-size:10px}
-.eco-acts span.hit{background:linear-gradient(var(--ouro-luz),var(--ouro-esc));color:var(--ouro-tinta);box-shadow:inset 0 0 0 1.5px var(--mad-linha)}
+.demo,.panel-mock{background:var(--mad);border:0;border-radius:14px;box-shadow:inset 0 0 0 2px var(--mad-linha),inset 0 0 0 4px var(--mad-luz),inset 0 0 0 6px var(--mad),inset 0 0 0 8px var(--mad-linha),0 40px 90px -40px rgba(0,0,0,.85);padding:16px}
+.demo-top{color:var(--text);text-shadow:0 1px 0 var(--mad-linha)}
+.demo-top .pill{font-size:10px;padding:5px 11px}
+.demo-top .pill.on{color:var(--ouro-tinta)}
+.demo-top .count{color:var(--mad-luz)}
+.demo-grid{background:var(--xadrez);padding:8px;border-radius:8px;box-shadow:inset 0 0 0 2px var(--mad-linha)}
+.demo-tile{border:2px solid var(--mad-linha);border-radius:8px}
 .feats .n{color:var(--ouro)}
-#lives,#automacoes{background:linear-gradient(180deg,transparent,rgba(51,32,43,.6) 14%,rgba(51,32,43,.6) 86%,transparent)}
+#lives,#configuracoes{background:linear-gradient(180deg,transparent,rgba(51,32,43,.6) 14%,rgba(51,32,43,.6) 86%,transparent)}
 .shot-frame{background:var(--mad);border:0;box-shadow:inset 0 0 0 2px var(--mad-linha),inset 0 0 0 4px var(--mad-luz),inset 0 0 0 6px var(--mad),inset 0 0 0 8px var(--mad-linha),0 60px 140px -50px rgba(0,0,0,.9);padding:12px}
 .note span{background:var(--vao);border:0;box-shadow:inset 0 0 0 2px var(--mad-linha),0 10px 30px -10px rgba(0,0,0,.6)}
 .note i{background:var(--ouro);box-shadow:0 0 0 5px rgba(252,203,15,.25)}
@@ -383,7 +376,21 @@ h2.big,.band h2,.band h1,#baixar h2{text-shadow:0 3px 0 var(--mad-linha),var(--t
 .warn svg{color:var(--mad-luz2)}
 #baixar .ballmini{filter:drop-shadow(0 20px 50px rgba(252,203,15,.35))}
 .halo{background:radial-gradient(circle,rgba(252,203,15,.12),transparent 60%)}
-/* seção Automações: o painel do jogo */
+/* demo dos layouts: a grade tem altura fixa e só a divisão muda */
+.demo-grid{aspect-ratio:16/10.5;grid-template-rows:1fr 1fr}
+.demo-tile{aspect-ratio:auto;min-width:0;min-height:0}
+.demo-grid[data-view="colunas"]{grid-template-columns:repeat(4,1fr);grid-template-rows:1fr}
+.demo-grid[data-view="uma"]{grid-template-columns:1fr;grid-template-rows:1fr}
+.demo-grid[data-view="uma"] .demo-tile:not(.sel){display:none}
+.demo-grid[data-view="uma"] .mon{scale:1.6}
+.demo-grid[data-view="colunas"] .mon{scale:1.4}
+.demo-tile .tile-head{white-space:nowrap}
+.demo-tile .tile-head i{flex:none}
+@media (max-width:560px){.demo-grid[data-view="colunas"] .tile-head{padding:7px 0;justify-content:center}.demo-grid[data-view="colunas"] .tile-head i{display:none}}
+.demo-top button.pill{appearance:none;cursor:pointer;font-family:inherit}
+.demo-top button.pill:focus-visible,.demo-tile:focus-visible{outline:2px solid var(--ouro-luz);outline-offset:2px}
+@media (max-width:560px){.demo-top{flex-wrap:wrap}.demo-top .count{margin-left:0;width:100%}}
+/* seção Configurações: o painel do jogo */
 .auto-grid{display:grid;grid-template-columns:minmax(0,.95fr) minmax(0,1.05fr);gap:clamp(40px,6vw,90px);align-items:center;margin-top:60px}
 .panel-mock{font-family:"Segoe UI",system-ui,sans-serif;color:var(--text);max-width:460px;justify-self:center;width:100%}
 .pm-head{display:flex;align-items:center;gap:8px;font:700 13px var(--hud);text-transform:uppercase;letter-spacing:.05em;text-shadow:0 1px 0 var(--mad-linha);padding:2px 4px 12px}
@@ -427,8 +434,6 @@ h2.big,.band h2,.band h1,#baixar h2{text-shadow:0 3px 0 var(--mad-linha),var(--t
   .band h1{font-size:64px}
   .tile-hud>span,.tile-head em{display:none}
   details p{padding-right:0}
-  .eco-acts{gap:4px;left:5px;right:5px;bottom:5px}
-  .eco-acts span{font-size:9.5px;padding:5px 0}
 }
 @media (prefers-reduced-motion:reduce){
   *,*::before,*::after{animation:none!important;transition:none!important;transition-delay:0s!important}
@@ -446,7 +451,7 @@ h2.big,.band h2,.band h1,#baixar h2{text-shadow:0 3px 0 var(--mad-linha),var(--t
   <a class="brand" href="#topo" aria-label="Idlecast, início"><img src="img/bola.svg" alt="" width="34" height="34">idlecast</a>
   <ul>
     <li><a href="#jogo">Jogo</a></li>
-    <li><a href="#automacoes">Automações</a></li>
+    <li><a href="#configuracoes">Configurações</a></li>
     <li><a href="#lives">Lives</a></li>
     <li><a href="#comecar">Como começar</a></li>
     <li><a href="#perguntas">Perguntas</a></li>
@@ -465,7 +470,7 @@ h2.big,.band h2,.band h1,#baixar h2{text-shadow:0 3px 0 var(--mad-linha),var(--t
       <div class="band" data-band="0.24,0.46" data-fx="split">
         <span class="kicker">O jogo</span>
         <h2 data-split>Até 4 contas do PokeIdle lado a lado.</h2>
-        <p class="sub">Cada uma com seu login. A Torre Eterna, a recompra e o Eco trabalham por você.</p>
+        <p class="sub">Cada uma com seu login. Em grade, em colunas ou com uma ampliada, do jeito que você preferir.</p>
       </div>
       <div class="band" data-band="0.5,0.74" data-fx="drop">
         <span class="kicker">As lives</span>
@@ -475,7 +480,7 @@ h2.big,.band h2,.band h1,#baixar h2{text-shadow:0 3px 0 var(--mad-linha),var(--t
       <div class="band final" data-band="0.78,1" data-fx="rise">
         <span class="kicker">Grátis para Windows</span>
         <h1 data-split>Idlecast<span class="dot">.</span><span class="sr"> O deck para PokeIdle com até 4 contas e pontos das lives</span></h1>
-        <p class="sub">O deck para PokeIdle: até 4 contas, a Torre Eterna e os pontos das lives da Twitch e da Kick no automático.</p>
+        <p class="sub">O deck para PokeIdle: até 4 contas e os pontos das lives da Twitch e da Kick no automático.</p>
         <div class="row">
           <a class="btn btn-gold js-download" href="https://github.com/idlecast/IdleCast-releases/releases/latest"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg><span class="js-download-label">Baixar para Windows</span></a>
           <a class="btn btn-ghost" href="#jogo">Ver o que ele faz</a>
@@ -486,12 +491,12 @@ h2.big,.band h2,.band h1,#baixar h2{text-shadow:0 3px 0 var(--mad-linha),var(--t
 
     <div class="scene" id="scene" aria-hidden="true">
       <div class="win" id="win">
-        <div class="win-bar"><b><img src="img/bola.svg" alt="">idlecast</b><small>POKEIDLE</small><span class="pill">+ Nova conta</span><span class="sp"></span><span class="pill">Lives</span><span class="pill">Eco</span><span class="pill">ULTRA</span><span class="pill gold">Automações</span></div>
+        <div class="win-bar"><b><img src="img/bola.svg" alt="">idlecast</b><small>POKEIDLE</small><span class="pill">+ Nova conta</span><span class="sp"></span><span class="pill">Lives</span><span class="pill">ULTRA</span><span class="pill gold">Configurações</span></div>
         <div class="win-body" id="tiles">
           <div class="tile"><div class="tile-head"><i></i>Conta 1<em>NV 87</em></div><div class="tile-art"><span class="mon a"></span><span class="mon b"></span></div><div class="tile-hud"><div class="xp"><i></i></div><span><span>Rota 12</span><span>XP +15%</span></span></div></div>
           <div class="tile"><div class="tile-head"><i></i>Conta 2<em>NV 64</em></div><div class="tile-art"><span class="mon a"></span><span class="mon b"></span></div><div class="tile-hud"><div class="xp"><i></i></div><span><span>Caverna</span><span>XP +15%</span></span></div></div>
           <div class="tile"><div class="tile-head"><i></i>Conta 3<em>NV 51</em></div><div class="tile-art"><span class="mon a"></span><span class="mon b"></span></div><div class="tile-hud"><div class="xp"><i></i></div><span><span>Praia</span><span>Captura +10%</span></span></div></div>
-          <div class="tile"><div class="tile-head"><i></i>Conta 4<span class="tchip">Torre 34/50</span><em>NV 33</em></div><div class="tile-art"><span class="mon a"></span><span class="mon b"></span></div><div class="tile-hud"><div class="xp"><i></i></div><span><span>Torre Eterna</span><span>Shiny +5%</span></span></div></div>
+          <div class="tile"><div class="tile-head"><i></i>Conta 4<em>NV 33</em></div><div class="tile-art"><span class="mon a"></span><span class="mon b"></span></div><div class="tile-hud"><div class="xp"><i></i></div><span><span>Floresta</span><span>Shiny +5%</span></span></div></div>
         </div>
         <div class="win-status"><span>4 contas · 4 ligadas · <span class="on-now">● 312 usando agora</span></span><span>Memória 1,9 GB · Lives: 4 de 6 no ar</span></div>
       </div>
@@ -546,64 +551,60 @@ h2.big,.band h2,.band h1,#baixar h2{text-shadow:0 3px 0 var(--mad-linha),var(--t
   <section id="jogo">
     <div class="wrap">
       <span class="label reveal">Na janela do jogo</span>
-      <h2 class="big reveal">Jogue com todas como se fosse uma.</h2>
-      <p class="lede reveal">Várias contas do PokeIdle no mesmo PC: cada uma tem login e dados separados, e todas ficam na mesma janela. O resto serve para você parar de repetir a mesma coisa quatro vezes.</p>
+      <h2 class="big reveal">Todas à vista. Ou só a que importa agora.</h2>
+      <p class="lede reveal">Várias contas do PokeIdle no mesmo PC: cada uma tem login e dados separados, e todas ficam na mesma janela. Veja as quatro de uma vez ou amplie só a que você está jogando.</p>
       <div class="game-grid">
         <div class="reveal">
-          <div class="eco" id="eco">
-            <div class="eco-top"><span class="pill on">Eco ligado</span><span class="pill">Grade</span><span class="count" id="ecoCount" aria-live="polite">0 cliques repetidos</span></div>
-            <div class="eco-grid">
-              <div class="eco-tile" role="button" tabindex="0" aria-label="Conta 1, clique para ver o Eco"><div class="tile-head"><i></i>Conta 1</div><span class="mon a"></span><span class="mon b"></span><div class="eco-acts"><span>Lutar</span><span>Capturar</span><span>Mochila</span></div></div>
-              <div class="eco-tile" role="button" tabindex="0" aria-label="Conta 2, clique para ver o Eco"><div class="tile-head"><i></i>Conta 2</div><span class="mon a"></span><span class="mon b"></span><div class="eco-acts"><span>Lutar</span><span>Capturar</span><span>Mochila</span></div></div>
-              <div class="eco-tile" role="button" tabindex="0" aria-label="Conta 3, clique para ver o Eco"><div class="tile-head"><i></i>Conta 3</div><span class="mon a"></span><span class="mon b"></span><div class="eco-acts"><span>Lutar</span><span>Capturar</span><span>Mochila</span></div></div>
-              <div class="eco-tile" role="button" tabindex="0" aria-label="Conta 4, clique para ver o Eco"><div class="tile-head"><i></i>Conta 4</div><span class="mon a"></span><span class="mon b"></span><div class="eco-acts"><span>Lutar</span><span>Capturar</span><span>Mochila</span></div></div>
+          <div class="demo" id="demo">
+            <div class="demo-top"><button type="button" class="pill on" data-view="grade" aria-pressed="true">Grade</button><button type="button" class="pill" data-view="colunas" aria-pressed="false">Colunas</button><button type="button" class="pill" data-view="uma" aria-pressed="false">Ampliada</button><span class="count" id="demoText" aria-live="polite">4 contas na tela</span></div>
+            <div class="demo-grid" id="demoGrid" data-view="grade">
+              <div class="demo-tile" role="button" tabindex="0" data-n="1" aria-label="Conta 1, clique para ampliar"><div class="tile-head"><i></i>Conta 1</div><span class="mon a"></span><span class="mon b"></span></div>
+              <div class="demo-tile" role="button" tabindex="0" data-n="2" aria-label="Conta 2, clique para ampliar"><div class="tile-head"><i></i>Conta 2</div><span class="mon a"></span><span class="mon b"></span></div>
+              <div class="demo-tile" role="button" tabindex="0" data-n="3" aria-label="Conta 3, clique para ampliar"><div class="tile-head"><i></i>Conta 3</div><span class="mon a"></span><span class="mon b"></span></div>
+              <div class="demo-tile" role="button" tabindex="0" data-n="4" aria-label="Conta 4, clique para ampliar"><div class="tile-head"><i></i>Conta 4</div><span class="mon a"></span><span class="mon b"></span></div>
             </div>
             <svg class="hand" id="hand" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3l13 7-6 1.6L10 18z" fill="#fff" stroke="#120f3d" stroke-width="1.5" stroke-linejoin="round"/></svg>
           </div>
-          <p class="eco-hint">Experimente: clique num botão de qualquer conta.</p>
+          <p class="demo-hint">Experimente: clique numa conta para ampliar e de novo para voltar.</p>
         </div>
         <ol class="feats stagger">
-          <li><span class="n">01</span><b>Eco</b><p>Um clique numa conta é repetido nas outras. Você joga uma e as quatro andam juntas.</p></li>
-          <li><span class="n">02</span><b>ULTRA</b><p>Liga o modo economia do jogo em todas as contas de uma vez.</p></li>
-          <li><span class="n">03</span><b>Recompra</b><p>Pokébolas, poções e reviver compradas sozinhas quando estão acabando.</p></li>
-          <li><span class="n">04</span><b>Layouts</b><p>Grade, colunas ou uma conta ampliada. Zoom e menos animações para pesar menos.</p></li>
-          <li><span class="n">05</span><b>Volta sozinho</b><p>Se a página de uma conta cair, ela é recarregada sem você mexer.</p></li>
+          <li><span class="n">01</span><b>Layouts</b><p>Grade, colunas ou uma conta ampliada. As outras continuam jogando.</p></li>
+          <li><span class="n">02</span><b>ULTRA</b><p>Liga o modo economia do jogo em todas as contas de uma vez, ou sozinho quando você não está usando.</p></li>
+          <li><span class="n">03</span><b>Mais leve</b><p>Menos animações e zoom ajustável, para pesar menos no PC.</p></li>
+          <li><span class="n">04</span><b>Volta sozinho</b><p>Se a página de uma conta cair, ela é recarregada sem você mexer.</p></li>
         </ol>
       </div>
     </div>
   </section>
 
-  <section id="automacoes">
+  <section id="configuracoes">
     <div class="wrap">
-      <span class="label reveal">Painel Automações</span>
-      <h2 class="big reveal">A Torre Eterna sobe sozinha. Todo dia.</h2>
-      <p class="lede reveal">Tudo que roda sozinho fica num painel ao lado das contas, na janela do jogo. Você vê o que cada conta está fazendo e muda na hora, sem menu escondido.</p>
+      <span class="label reveal">Painel Configurações</span>
+      <h2 class="big reveal">Tudo de cada conta, num painel só.</h2>
+      <p class="lede reveal">Fica ao lado das contas, na janela do jogo. Você muda na hora o que vale para uma conta ou para todas, sem menu escondido.</p>
       <div class="auto-grid">
         <div class="panel-mock reveal" aria-hidden="true">
-          <div class="pm-head"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M4 6h10M18 6h2M4 12h4M12 12h8M4 18h12M20 18h0"/><circle cx="16" cy="6" r="2"/><circle cx="10" cy="12" r="2"/><circle cx="18" cy="18" r="2"/></svg>Automações</div>
-          <div class="pm-tabs"><span>Conta 1</span><span>Conta 2</span><span>Conta 3</span><span class="on">Conta 4</span></div>
+          <div class="pm-head"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M4 6h10M18 6h2M4 12h4M12 12h8M4 18h12M20 18h0"/><circle cx="16" cy="6" r="2"/><circle cx="10" cy="12" r="2"/><circle cx="18" cy="18" r="2"/></svg>Configurações</div>
+          <div class="pm-tabs"><span class="on">Conta 1</span><span>Conta 2</span><span>Conta 3</span><span>Conta 4</span></div>
           <div class="pm-card">
-            <div class="pm-title"><img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABYAAAAWCAYAAADEtGw7AAABKUlEQVR42mNgoBFghDGkRVT+o0s+fXOHEZscLnFkOSZkwbMXzjA0N09gMDV1wXABLnFcepjQFV66eA2r13CJ45JjQRcICfNiWLNqGwMDgwsDw2mG/zBX3bn1BKc4wTCGKbx18wEDAwMDg5q6AgMDAwOcDwPo4pcuXmN48PAew+nTe+BhjDXy0C3AFwQwA9Ejj4WYmCYGwPTjjLynb+4wGhuYMKioycC9TMi16IZiNRgXeLBYgOHBYgGifcBErKEpBdYMKQXWRBvORKssjZGOsSU7bEBPXwvKgqRr9HBmIcZ2hdgPDHveboWyGQY2KJjQg4Fcg9D1MqJLPjlkQZbBMnYnUNIzRhgf3XSMGp7HLCuILSdwlRcYZQU5hqInO+TCCMVgYwMThkEPAN4guFG5GXUEAAAAAElFTkSuQmCC" alt="">Torre Eterna<i class="tg on"></i></div>
-            <div class="pm-row">Subir até <b>Andar 50</b></div>
-            <div class="pm-row">Depois de cada guardião <b>AoE 3×3</b></div>
-            <div class="pm-row">Pokémon em cada andar <b>O melhor pelo ataque</b></div>
-            <div class="pm-now">Agora: <em>andar 34 de 50</em> · 2 Boss Tokens</div>
-            <div class="pm-log">venceu o guardião do andar 30<br>escolheu +dano no andar 33<br>fechou o marco da semana</div>
-          </div>
-          <div class="pm-card">
-            <div class="pm-title">Recompra<i class="tg on"></i></div>
-            <div class="pm-row">Pokébolas, poções e reviver <b>quando acabam</b></div>
+            <div class="pm-title">Conta</div>
+            <div class="pm-row">Ligada <i class="tg on"></i></div>
+            <div class="pm-row">Som <i class="tg"></i></div>
+            <div class="pm-row">Twitch das lives <b>Conectada</b></div>
+            <div class="pm-row">Kick das lives <b>Conectada</b></div>
           </div>
           <div class="pm-card">
             <div class="pm-title">Todas as contas</div>
+            <div class="pm-row">ULTRA automático <i class="tg on"></i></div>
+            <div class="pm-row">Menos animações <i class="tg on"></i></div>
             <div class="pm-row">Liberar de tempo em tempo <b>A cada 4 h</b></div>
             <span class="pm-btn">Liberar memória</span>
           </div>
         </div>
         <ol class="feats stagger">
-          <li><span class="n">01</span><b>Torre Eterna automática</b><p>Uma vez por dia, com Boss Tokens, a conta vai ao Centro, entra na Torre e sobe até o andar que você escolheu. Escolhe o pokémon de cada andar, poupa os mais fortes e volta para a hunt.</p></li>
-          <li><span class="n">02</span><b>Tudo à vista</b><p>Torre, recompra, Eco, ULTRA e menos animações num painel só, com o que cada conta está fazendo agora.</p></li>
-          <li><span class="n">03</span><b>Uma Twitch e uma Kick por conta</b><p>Cada conta do jogo entra na Twitch e na Kick dela pelo painel e junta os próprios pontos das lives.</p></li>
+          <li><span class="n">01</span><b>Uma Twitch e uma Kick por conta</b><p>Cada conta do jogo entra na Twitch e na Kick dela pelo painel e junta os próprios pontos das lives.</p></li>
+          <li><span class="n">02</span><b>Voto no IdleHub na hora certa</b><p>Quando o voto da sua conta principal libera, a página abre sozinha no navegador. Você só confirma.</p></li>
+          <li><span class="n">03</span><b>ULTRA automático</b><p>Entra quando o jogo está minimizado ou parado. Com uma conta ampliada, só as outras economizam.</p></li>
           <li><span class="n">04</span><b>Liberar memória</b><p>Limpa o cache e recarrega as contas uma de cada vez. Na hora, de tempo em tempo ou quando a RAM passa do limite.</p></li>
         </ol>
       </div>
@@ -661,7 +662,7 @@ h2.big,.band h2,.band h1,#baixar h2{text-shadow:0 3px 0 var(--mad-linha),var(--t
         <svg class="steps-line" viewBox="0 0 1000 2" preserveAspectRatio="none" aria-hidden="true"><path d="M0 1H1000"/><path class="run" d="M0 1H1000"/></svg>
         <div class="step"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg></div><small>PASSO 1</small><h3>Baixe o instalador</h3><p>Um arquivo só, o <b>Idlecast-Setup.exe</b>, direto do GitHub.</p></div>
         <div class="step"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg></div><small>PASSO 2</small><h3>Escolha a pasta</h3><p>O instalador é em português e cria os atalhos na área de trabalho e no menu Iniciar.</p></div>
-        <div class="step"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h4a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2h-4M10 17l5-5-5-5M15 12H3"/></svg></div><small>PASSO 3</small><h3>Entre nas contas</h3><p>No jogo, com e-mail e senha, Discord ou Google. A Twitch e a Kick de cada conta, pelo painel <b>Automações</b>.</p></div>
+        <div class="step"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h4a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2h-4M10 17l5-5-5-5M15 12H3"/></svg></div><small>PASSO 3</small><h3>Entre nas contas</h3><p>No jogo, com e-mail e senha, Discord ou Google. A Twitch e a Kick de cada conta, pelo painel <b>Configurações</b>.</p></div>
       </div>
       <div class="warn reveal"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="M12 8v5M12 16h.01"/></svg><p>O Windows pode avisar que o app não é reconhecido, porque ele ainda não tem assinatura digital paga. Clique em <b>Mais informações</b> e depois em <b>Executar assim mesmo</b>.</p></div>
     </div>
@@ -677,11 +678,12 @@ h2.big,.band h2,.band h1,#baixar h2{text-shadow:0 3px 0 var(--mad-linha),var(--t
         <details open><summary>É de graça?<i aria-hidden="true"></i></summary><p>Sim. Sem plano pago e sem anúncio.</p></details>
         <details><summary>O app guarda minhas senhas?<i aria-hidden="true"></i></summary><p>Não. O login é feito nas páginas oficiais do PokeIdle, da Twitch e da Kick, dentro do app ou, no Google, Amazon e Apple, numa janela do navegador com um perfil temporário que é apagado no fim. As sessões ficam só no seu computador e o Idlecast nunca grava nem mostra os tokens delas.</p></details>
         <details><summary>Consigo entrar no jogo com o Google?<i aria-hidden="true"></i></summary><p>Sim. Clique em <b>Login com Google</b> no jogo: o app abre o seu navegador (Chrome, Edge, Brave, Vivaldi ou Opera) numa janela à parte, porque o Google não deixa fazer login dentro de apps. Entre com o Google lá e, assim que o jogo aparecer logado, a janela fecha sozinha e a conta abre logada no app. E-mail e senha e Discord entram direto no app.</p></details>
-        <details><summary>Preciso estar logado na Twitch e na Kick?<i aria-hidden="true"></i></summary><p>Para ganhar pontos de canal, sim. Cada conta do jogo entra na Twitch e na Kick dela pelo painel <b>Automações</b> (cartão Conta): o login abre no navegador (com senha, Google, Amazon ou Apple) e a janela fecha sozinha quando você entra. Sem login as lives continuam no painel, mas as vagas automáticas ficam paradas.</p></details>
-        <details><summary>Como atualizo?<i aria-hidden="true"></i></summary><p>Não precisa fazer nada. O app procura versão nova sozinho e baixa em segundo plano. Quando ela fica pronta, aparece <b>Versão … · reiniciar</b> na barra de cima da janela do jogo: clique quando quiser, ou ela é instalada quando você fechar o app. Ele nunca reinicia sozinho no meio do jogo.</p></details>
-        <details><summary>A Torre Eterna é automática mesmo?<i aria-hidden="true"></i></summary><p>Sim, e vem desligada. Ligue por conta no painel <b>Automações</b>, escolha até que andar subir e o que fazer depois de cada guardião. Uma vez por dia, com Boss Tokens, a conta entra sozinha, sobe e volta para a hunt. Depois de feita, ela só confere de novo na virada do dia.</p></details>
+        <details><summary>Preciso estar logado na Twitch e na Kick?<i aria-hidden="true"></i></summary><p>Para ganhar pontos de canal, sim. Cada conta do jogo entra na Twitch e na Kick dela pelo painel <b>Configurações</b> (cartão Conta): o login abre no navegador (com senha, Google, Amazon ou Apple) e a janela fecha sozinha quando você entra. Sem login as lives continuam no painel, mas as vagas automáticas ficam paradas.</p></details>
+        <details><summary>Como atualizo?<i aria-hidden="true"></i></summary><p>Não precisa fazer nada. O app procura versão nova sozinho e baixa em segundo plano. Quando ela fica pronta, abre uma janela com as novidades: clique em <b>Reiniciar e atualizar</b> ou deixe para depois, e ela é instalada quando você fechar o app. Ele nunca reinicia sozinho no meio do jogo.</p></details>
+        <details><summary>Cadê a Torre automática, o Eco e a Recompra?<i aria-hidden="true"></i></summary><p>Saíram na versão 1.2.5. Os Termos do PokeIdle passaram a proibir automação de fora, então a Torre automática e o Eco foram retirados. A Recompra saiu porque o próprio jogo já tem a dele: ligue lá para continuar comprando pokébolas, poções e reviver.</p></details>
+        <details><summary>O Idlecast vota no IdleHub por mim?<i aria-hidden="true"></i></summary><p>Não. O IdleHub pede uma confirmação de que é uma pessoa em cada voto. O app controla o tempo e abre a página quando libera: ligue no botão da urna, no cabeçalho da sua conta principal.</p></details>
         <details><summary>O app fica pesado com 4 contas?<i aria-hidden="true"></i></summary><p>Dá para deixar leve: <b>ULTRA</b> e <b>menos animações</b> aliviam o jogo, e <b>Liberar memória</b> limpa o cache e recarrega as contas uma de cada vez (na hora, de tempo em tempo ou acima de um limite de RAM). A barra de baixo mostra quanta memória o app está usando.</p></details>
-        <details><summary>Dá para jogar com várias contas do PokeIdle no mesmo PC?<i aria-hidden="true"></i></summary><p>Sim. O Idlecast abre até 4 contas do PokeIdle ao mesmo tempo, cada uma com o seu login e os seus dados, lado a lado numa janela só. Com o <b>Eco</b>, um clique numa conta vale para todas.</p></details>
+        <details><summary>Dá para jogar com várias contas do PokeIdle no mesmo PC?<i aria-hidden="true"></i></summary><p>Sim. O Idlecast abre até 4 contas do PokeIdle ao mesmo tempo, cada uma com o seu login e os seus dados, lado a lado numa janela só.</p></details>
         <details><summary>Funciona no Mac ou no Linux?<i aria-hidden="true"></i></summary><p>Por enquanto, só no Windows 10 e 11, de 64 bits.</p></details>
       </div>
     </div>
@@ -929,54 +931,41 @@ h2.big,.band h2,.band h1,#baixar h2{text-shadow:0 3px 0 var(--mad-linha),var(--t
     document.querySelectorAll('[data-count]').forEach(el => { el.textContent = el.dataset.count; });
   });
 
-  // ---------- o momento interativo: Eco ----------
-  const eco = document.getElementById('eco');
-  const ecoTiles = [...eco.querySelectorAll('.eco-tile')];
-  const ecoCount = document.getElementById('ecoCount');
+  // ---------- o momento interativo: layouts ----------
+  const demo = document.getElementById('demo');
+  const demoGrid = document.getElementById('demoGrid');
+  const demoTiles = [...demo.querySelectorAll('.demo-tile')];
+  const demoText = document.getElementById('demoText');
+  const demoButtons = [...demo.querySelectorAll('button[data-view]')];
   const hand = document.getElementById('hand');
-  let repeated = 0, touched = false;
-  function echo(fromIdx, rx, ry) {
-    ecoTiles.forEach((t, i) => {
-      const delay = i === fromIdx || reduce.matches ? 0 : 90 + Math.abs(i - fromIdx) * 70;
-      setTimeout(() => {
-        if (!reduce.matches) {
-          const r = document.createElement('span');
-          r.className = 'ripple';
-          r.style.left = (rx * 100) + '%'; r.style.top = (ry * 100) + '%';
-          t.appendChild(r);
-          setTimeout(() => r.remove(), 800);
-        }
-        const tb = t.getBoundingClientRect();
-        const x = tb.left + rx * tb.width, y = tb.top + ry * tb.height;
-        const hit = [...t.querySelectorAll('.eco-acts span')].find(b => { const bb = b.getBoundingClientRect(); return x >= bb.left && x <= bb.right && y >= bb.top && y <= bb.bottom; });
-        if (hit) { hit.classList.add('hit'); setTimeout(() => hit.classList.remove('hit'), 650); }
-      }, delay);
-    });
-    repeated += ecoTiles.length - 1;
-    ecoCount.textContent = repeated + ' cliques repetidos';
+  let picked = 0, touched = false;
+  function setView(view, index = picked) {
+    picked = index;
+    demoGrid.dataset.view = view;
+    demoTiles.forEach((t, i) => { t.classList.toggle('sel', i === picked); t.setAttribute('aria-label', 'Conta ' + (i + 1) + (view === 'uma' ? ', clique para voltar à grade' : ', clique para ampliar')); });
+    demoButtons.forEach(b => { const on = b.dataset.view === view; b.classList.toggle('on', on); b.setAttribute('aria-pressed', String(on)); });
+    demoText.textContent = view === 'uma' ? 'Conta ' + (picked + 1) + ' ampliada' : '4 contas na tela';
   }
-  ecoTiles.forEach((t, i) => {
-    t.addEventListener('pointerdown', e => {
-      touched = true; hand.style.opacity = 0;
-      const r = t.getBoundingClientRect();
-      echo(i, (e.clientX - r.left) / r.width, (e.clientY - r.top) / r.height);
-    });
-    t.addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); touched = true; echo(i, 0.5, 0.9); } });
+  const stopHand = () => { touched = true; hand.style.opacity = 0; };
+  const pick = i => { stopHand(); setView(demoGrid.dataset.view === 'uma' ? 'grade' : 'uma', i); };
+  demoButtons.forEach(b => b.addEventListener('click', () => { stopHand(); setView(b.dataset.view); }));
+  demoTiles.forEach((t, i) => {
+    t.addEventListener('click', () => pick(i));
+    t.addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); pick(i); } });
   });
   // Uma demonstração sozinha na primeira vez que a seção aparece.
   new IntersectionObserver((es, obs) => {
     if (!es[0].isIntersecting) return;
     obs.disconnect();
     if (reduce.matches) return;
-    const t = ecoTiles[0], er = eco.getBoundingClientRect(), tr = t.getBoundingClientRect();
-    const acts = t.querySelectorAll('.eco-acts span')[1].getBoundingClientRect();
-    const rx = (acts.left + acts.width / 2 - tr.left) / tr.width, ry = (acts.top + acts.height / 2 - tr.top) / tr.height;
-    const x = acts.left + acts.width / 2 - er.left, y = acts.top + acts.height / 2 - er.top;
+    const er = demo.getBoundingClientRect(), tr = demoTiles[1].getBoundingClientRect();
+    const x = tr.left + tr.width / 2 - er.left, y = tr.top + tr.height / 2 - er.top;
     hand.style.transform = 'translate(' + (x + 80) + 'px,' + (y + 70) + 'px)';
     setTimeout(() => { if (touched) return; hand.style.opacity = 1; hand.style.transform = 'translate(' + (x - 6) + 'px,' + (y - 4) + 'px)'; }, 700);
-    setTimeout(() => { if (!touched) echo(0, rx, ry); }, 1700);
+    setTimeout(() => { if (!touched) setView('uma', 1); }, 1700);
     setTimeout(() => { hand.style.opacity = 0; }, 2600);
-  }, { threshold: 0.6 }).observe(eco);
+    setTimeout(() => { if (!touched) setView('grade', 0); }, 4200);
+  }, { threshold: 0.6 }).observe(demo);
 
   // ---------- download direto do último release ----------
   fetch('https://api.github.com/repos/idlecast/IdleCast-releases/releases/latest')

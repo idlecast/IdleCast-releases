@@ -13,16 +13,15 @@ Baixe o `Idlecast-Setup-<versão>.exe`, abra e escolha a pasta. Depois de instal
 **Jogo PokeIdle com multi conta**
 - Até 4 contas do PokeIdle abertas ao mesmo tempo, cada uma com login separado.
 - Layouts em grade, colunas ou uma conta ampliada.
-- **Eco**: um clique numa conta é repetido nas outras.
-- **ULTRA**: liga o modo economia do jogo em todas as contas.
-- **Recompra** automática de pokébolas, poções e reviver.
+- **ULTRA**: liga o modo economia do jogo em todas as contas, ou sozinho quando você não está usando.
+- Menos animações e zoom ajustável.
 - Página que cai é recarregada sozinha.
 
-**Painel Automações (na janela do jogo)**
-- **Torre Eterna** automática por conta: uma vez por dia, com Boss Tokens, entra, sobe até o andar escolhido e volta para a hunt.
-- Torre, recompra, Eco, ULTRA e menos animações num painel só, com o que cada conta está fazendo agora.
+**Painel Configurações (na janela do jogo)**
+- Som, login, ULTRA e menos animações num painel só, com uma aba por conta.
 - Twitch e Kick de cada conta do jogo, cada uma juntando os próprios pontos.
 - **Liberar memória**: na hora, de tempo em tempo ou acima de um limite de RAM.
+- **Voto no IdleHub**: a página abre sozinha quando o voto da conta principal libera, e você confirma lá.
 - Visual no estilo da HUD do PokeIdle.
 
 **Lives da Twitch e da Kick para os bônus do jogo**
@@ -45,10 +44,13 @@ O aviso aparece porque o app ainda não tem assinatura digital paga. Clique em *
 Com **e-mail e senha** ou **Discord**, direto no app. Com o **Google**, clique em **Login com Google**: o app abre o Chrome (ou o Edge) numa janela à parte, porque o Google não permite login dentro de apps. Entre lá e, assim que o jogo aparecer logado, a janela fecha sozinha e a conta abre logada no app.
 
 **Preciso estar logado na Twitch e na Kick?**
-Sim, para ganhar pontos de canal. Cada conta do jogo entra na Twitch e na Kick dela pelo painel **Automações**: o login abre no navegador (com senha, Google, Amazon ou Apple) e a janela fecha sozinha quando você entra.
+Sim, para ganhar pontos de canal. Cada conta do jogo entra na Twitch e na Kick dela pelo painel **Configurações**: o login abre no navegador (com senha, Google, Amazon ou Apple) e a janela fecha sozinha quando você entra.
 
 **Como atualizo?**
-Não precisa fazer nada. O app procura versão nova sozinho e baixa em segundo plano. Quando ela fica pronta, aparece **Versão … · reiniciar** na barra de cima da janela do jogo; se preferir, ela é instalada quando você fechar o app.
+Não precisa fazer nada. O app procura versão nova sozinho e baixa em segundo plano. Quando ela fica pronta, abre uma janela com as novidades e o botão **Reiniciar e atualizar**; se preferir, ela é instalada quando você fechar o app.
+
+**Cadê a Torre automática, o Eco e a Recompra?**
+Saíram na versão 1.2.5. Os Termos do PokeIdle passaram a proibir automação de fora, e a Recompra o próprio jogo já tem.
 
 **Funciona no Mac ou no Linux?**
 Por enquanto, só no Windows 10 e 11 (64 bits).
